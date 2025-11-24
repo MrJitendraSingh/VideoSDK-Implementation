@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">VideoSdkImp</string>
+    <string name="video_call_activity">VideoCallActivity</string>
+</resources>
